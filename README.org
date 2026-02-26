@@ -1,0 +1,14 @@
+* Tracker
+
+* Description
+- Domain agnostic robust tracking utility.
+
+* Capabilities
+- Setting start date for when tracker should start running
+- Categorizing tracked items
+- Tagging tracked items
+- On the fly addition of tags
+- Setting custom units
+
+* Future directions
+- Scheduling reminders based on how often an item is set to be tracked
